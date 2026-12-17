@@ -1,0 +1,19 @@
+{
+  "name": "genesyspay-v2-payment-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Backend integration for Genesyspay v2 PayIns",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
